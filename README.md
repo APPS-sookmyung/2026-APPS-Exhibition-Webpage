@@ -57,7 +57,42 @@
 <div id="4"></div>
 
 ## 💻 개발 팀 소개
-
+<table align="center">
+  <tr>
+    <td align="center" width="260">
+      <img src="https://github.com/chaeeah.png" width="120" alt="우채아" /><br />
+      <b>우채아</b><br />
+      <a href="https://github.com/chaeeah">@chaeeah</a>
+    </td>
+    <td align="center" width="260">
+      <img src="https://github.com/soyoung456.png" width="120" alt="윤소영" /><br />
+      <b>윤소영</b><br />
+      <a href="https://github.com/soyoung456">@soyoung456</a>
+    </td>
+    <td align="center" width="260">
+      <img src="https://github.com/uuzjin.png" width="120" alt="임유진" /><br />
+      <b>임유진</b><br />
+      <a href="https://github.com/uuzjin">@uuzjin</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/ooyoo80.png" width="120" alt="유채영" /><br />
+      <b>유채영</b><br />
+      <a href="https://github.com/ooyoo80">@ooyoo80</a>
+    </td>
+    <td align="center">
+      <img src="https://github.com/seulgi25.png" width="120" alt="정슬기" /><br />
+      <b>정슬기</b><br />
+      <a href="https://github.com/seulgi25">@seulgi25</a>
+    </td>
+    <td align="center">
+      <img src="https://github.com/nayun0083.png" width="120" alt="김나윤" /><br />
+      <b>김나윤</b><br />
+      <a href="https://github.com/nayun0083">@nayun0083</a>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -87,18 +122,10 @@
 
 ### 커밋 예시
 
-```
-<type>(<scope>): <subject>          -- 헤더
-<BLANK LINE>
-<body>                              -- 본문
-```
-
 ex)
 
 ```
 fix: 시험 종료 기능 수정
-
-[본문(선택 사항)]
 ```
 
 <br>
