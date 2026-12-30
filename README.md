@@ -1,3 +1,5 @@
+# PR 자동 리뷰어 지정 테스트용 커밋입니다
+
 <div align="center">
   <h1>Sookmyung APPS Exhibition 2026</h1>
   <p><a href='https://github.com/APPS-sookmyung'>숙명여자대학교 소프트웨어학부 학회 APPS</a>   온라인 전시회</p>
